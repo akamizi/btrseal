@@ -1,2 +1,16 @@
 target/
 *.swp
+
+# Documenti e configurazione usati da AI: non vanno nel repo remoto
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.cursorrules
+.windsurfrules
+.aider*
+.continue/
+.codex/
+.github/copilot-instructions.md
+docs/superpowers/
